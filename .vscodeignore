@@ -1,0 +1,21 @@
+# Exclude development and source files
+**/*.ts
+**/*.map
+**/*.tsbuildinfo
+
+tsconfig.json
+scripts/**
+
+# Exclude editor and repo config
+.vscode/**
+.git/**
+.github/**
+.editorconfig
+.eslint*
+.prettier*
+.npmrc
+
+# OS junk
+**/.DS_Store
+
+

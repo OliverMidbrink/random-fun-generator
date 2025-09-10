@@ -1,0 +1,66 @@
+{
+  "name": "random-generator-explorer",
+  "displayName": "Random Fun Generator",
+  "description": "Minimal extension that adds a 'Random Generator' view to the Explorer with a demo generator UI.",
+  "version": "0.0.3",
+  "publisher": "OliverMidbrink2",
+  
+  "author": {
+    "name": "Oliver Midbrink"
+  },
+  "homepage": "https://github.com/OliverMidbrink/vs-code-slots-extension",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OliverMidbrink/vs-code-slots-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OliverMidbrink/vs-code-slots-extension/issues"
+  },
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "random",
+    "generator",
+    "webview",
+    "explorer view",
+    "demo"
+  ],
+  "license": "MIT",
+  "icon": "media/dark-circle-128.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "pricing": "Free",
+  "activationEvents": [
+    "onView:randomGeneratorView"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "views": {
+      "explorer": [
+        {
+          "id": "randomGeneratorView",
+          "name": "Random Generator",
+          "type": "webview"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.92.0",
+    "@vscode/vsce": "^3.6.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.4.0"
+  }
+}
